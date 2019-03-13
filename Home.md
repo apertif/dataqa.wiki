@@ -16,8 +16,6 @@
       - Example: `python set_up_qa.py <obs_id>`
       - This will create the directory structure by default to `/home/<user>/qa_science_demo_2019/<obs_id>`
 
-   6. Go to `/home/<user>/qa_science_demo_2019/<obs_id>`
-
 2. Run crosscal qa 
 
 3. Run selfcal qa
