@@ -35,7 +35,7 @@ crosscal<br>
 
 4. Run continuum qa
 
-   1. Run pybdsf
+   1. Run pybdsf (not yet fully de-bugged)
       - Example: `python run_pybdsf.py <obs_id>`
       - The script creates a directory for each beam in `/home/<user>/qa_science_demo_2019/<obs_id>/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
 
@@ -46,7 +46,7 @@ crosscal<br>
    1. Run mosaic
   
    2. Run pybdsf
-      - Example: `python run_pybdsf.py <obs_id> --mosaic_name="/path/to/mosaic"
+      - Example: `python run_pybdsf.py <obs_id> --mosaic_name="/path/to/mosaic.fits"
       - The script creates a directory in `/home/<user>/qa_science_demo_2019/<obs_id>/mosaic/pybdsf/`. 
 
 
