@@ -29,14 +29,26 @@ crosscal<br>
 
 2. Run crosscal qa 
 
-   Example: `python run_ccal_plots <scannumber> <fluxcal> [-p --/path/to/write/images/too]`
+   - Example: `python run_ccal_plots <scannumber> <fluxcal> [-p --/path/to/write/images/too]`
 
 3. Run selfcal qa
 
 4. Run continuum qa
 
+   1. Run pybdsf
+      - Example: `python run_pybdsf.py <obs_id>`
+      - The script creates a directory for each beam in `/home/<user>/qa_science_demo_2019/<obs_id>/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
+
 5. Run line qa
 
 6. Run mosaic qa
+
+   1. Run mosaic
+  
+   2. Run pybdsf
+      - Example: `python run_pybdsf.py <obs_id> --mosaic_name="/path/to/mosaic"
+      - The script creates a directory in `/home/<user>/qa_science_demo_2019/<obs_id>/mosaic/pybdsf/`. 
+
+
 
 7. Put relevant information into Google-Doc
