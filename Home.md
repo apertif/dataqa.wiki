@@ -14,19 +14,13 @@ crosscal<br>
    1. Log-in to Happili-01
    2. Open a screen session (optional, but recommended)
       - Example: `screen -S dataqa`
-
-   3. Clone the repository to your home
-      - Example: `git clone https://github.com/apertif/dataqa.git`
-
-   4. Go to the cloned directory (e.g., `/home/<user>/dataqa`)
-
-   5. Run set_up_qa.py 
-      - Example: `python set_up_qa.py <obs_id>`
-      - This will create the directory structure by default to `/home/<user>/qa_science_demo_2019/<obs_id>`
-
-   6. Set environment for apercal (if not already done)
+   3. Set environment for apercal (if not already done)
       - See <https://github.com/apertif/apercal/wiki/Running-apercal-on-happili>
+   4. Run set_up_qa.py 
+      - Example: `python set_up_qa.py <obs_id>`
+      - This will create the directory structure by default to `/data/apertif/<TASKID>/qa`
 
+   
 2. Run crosscal qa 
 
    - Example: `python run_ccal_plots <scannumber> <fluxcal> [-p --/path/to/write/images/too]`
@@ -36,8 +30,8 @@ crosscal<br>
 4. Run continuum qa
 
    1. Run pybdsf (not yet fully de-bugged)
-      - Example: `python run_pybdsf.py <obs_id>`
-      - The script creates a directory for each beam in `/home/<user>/qa_science_demo_2019/<obs_id>/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
+      - Example: `python run_pybdsf_validation.py <obs_id>`
+      - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
 
 5. Run line qa
 
@@ -46,8 +40,8 @@ crosscal<br>
    1. Run mosaic
   
    2. Run pybdsf
-      - Example: `python run_pybdsf.py <obs_id> --mosaic_name="/path/to/mosaic.fits"
-      - The script creates a directory in `/home/<user>/qa_science_demo_2019/<obs_id>/mosaic/pybdsf/`. 
+      - Example: `python run_pybdsf_validation.py <obs_id> --mosaic_name="/path/to/mosaic.fits"
+      - The script creates a directory in `/data/apertif/<TASKID>/qa/mosaic/pybdsf/`. 
 
 
 
