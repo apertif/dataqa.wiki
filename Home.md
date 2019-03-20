@@ -39,8 +39,8 @@ crosscal<br>
 
    1. Run mosaic
       - change obs_id in make_mosaic_image.py
-      - python make_mosaic_image.py
-      - This script will create a directory: /data/apertif/<TASKID>/mosaic/ and place the mosaic image there (miriad image + fits image).
+      - `python make_mosaic_image.py`
+      - This script will create a directory: `/data/apertif/<TASKID>/mosaic/` and place the mosaic image there (miriad image + fits image).
   
    2. Run pybdsf
       - Example: `python run_pybdsf_validation.py <obs_id> --mosaic_name="/path/to/mosaic.fits"
