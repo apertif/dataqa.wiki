@@ -16,9 +16,6 @@ crosscal<br>
       - Example: `screen -S dataqa`
    3. Set environment for apercal (if not already done)
       - See <https://github.com/apertif/apercal/wiki/Running-apercal-on-happili>
-   4. Run set_up_qa.py 
-      - Example: `python set_up_qa.py <obs_id>`
-      - This will create the directory structure by default to `/data/apertif/<TASKID>/qa`
 
    
 2. Run crosscal qa 
