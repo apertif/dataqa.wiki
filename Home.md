@@ -41,7 +41,7 @@ crosscal<br>
       - `python make_mosaic_image.py <obs_id>`
       - This script will create a directory: `/data/apertif/<obs_id>/mosaic/` and place the mosaic image there (miriad image + fits image).
 
-      - If not all of the beams have a continuum image there will be an error message, but the script will still run and create a mosaic from the beams that have a continuum image fits file. 
+      - If not all of the beams have a continuum image there will be an error message, but the script will still run and create a mosaic from the beams that have a continuum image (fits file). 
       - The script breaks if there are no beams at all to mosaic.
  
   
