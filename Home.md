@@ -29,8 +29,8 @@ crosscal<br>
 
 4. Run continuum qa
 
-   1. Run pybdsf (not yet fully de-bugged)
-      - Example: `python run_pybdsf_validation.py <obs_id>`
+   1. Run continuum validation
+      - Example: `python run_continuum_validation.py <obs_id>`
       - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
 
 5. Run line qa
@@ -43,8 +43,7 @@ crosscal<br>
       - This script will create a directory: `/data/apertif/<TASKID>/mosaic/` and place the mosaic image there (miriad image + fits image).
   
    2. Run pybdsf
-      - Example: `python run_pybdsf_validation.py <obs_id> --mosaic_name="/path/to/mosaic.fits"
-      - The script creates a directory in `/data/apertif/<TASKID>/qa/mosaic/pybdsf/`. 
+      - Example: `python run_continuum_validation.py <obs_id> --for_mosaic
 
 
 
