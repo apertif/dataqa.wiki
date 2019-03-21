@@ -43,7 +43,7 @@ crosscal<br>
 
       - If not all of the beams have a continuum image there will be an error message, but the script will still run and create a mosaic from the beams that have a continuum image (fits file). 
       - The script breaks if there are no beams at all to mosaic.
-      - Other issues could be if the obs_id is too long. eg. more then 15 characters (the default is usually 9). In this case miriad protests and the script breaks. 
+      - Other issues could be if the obs_id is too long. eg. more then 15 characters (regular obs_ids are 9). In this case miriad protests and the script breaks. 
  
   
    2. Run pybdsf
