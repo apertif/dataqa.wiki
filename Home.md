@@ -20,7 +20,7 @@ crosscal<br>
    
 2. Run crosscal qa 
 
-   - Example: `python run_ccal_plots <scannumber> <fluxcal> [-p --/path/to/write/images/too]`
+   - Example: `python run_ccal_plots.py <scannumber> <fluxcal> [-p --/path/to/write/images/too]`
 
 3. Run selfcal qa
 
