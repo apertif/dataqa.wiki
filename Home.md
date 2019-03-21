@@ -38,9 +38,12 @@ crosscal<br>
 6. Run mosaic qa
 
    1. Run mosaic
-      - change obs_id in make_mosaic_image.py
-      - `python make_mosaic_image.py`
-      - This script will create a directory: `/data/apertif/<TASKID>/mosaic/` and place the mosaic image there (miriad image + fits image).
+      - `python make_mosaic_image.py <obs_id>`
+      - This script will create a directory: `/data/apertif/<obs_id>/mosaic/` and place the mosaic image there (miriad image + fits image).
+
+      - If not all of the beams have a continuum image there will be an error message, but the script will still run and create a mosaic from the beams that have a continuum image fits file. 
+      - The script breaks if there are no beams at all to mosaic.
+ 
   
    2. Run pybdsf
       - Example: `python run_continuum_validation.py <obs_id> --for_mosaic
