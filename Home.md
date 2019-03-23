@@ -26,9 +26,8 @@ crosscal<br>
 
 4. Run continuum qa
 
-   1. Run continuum validation
-      - Example: `python run_continuum_validation.py <obs_id>`
-      - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/`. Otherwise, there would be too many files in a single directory.
+   - Example: `python run_continuum_validation.py <obs_id>`
+   - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/`. Otherwise, there would be too many files in a single directory.
 
 5. Run line qa
    
@@ -45,7 +44,7 @@ crosscal<br>
       - Other issues could be if the obs_id is too long. eg. more then 15 characters (regular obs_ids are 9). In this case miriad protests and the script breaks. 
  
   
-   2. Run pybdsf
+   2. Run validation
       - Example: `python run_continuum_validation.py <obs_id> --for_mosaic
 
 
