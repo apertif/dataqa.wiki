@@ -28,9 +28,11 @@ crosscal<br>
 
    1. Run continuum validation
       - Example: `python run_continuum_validation.py <obs_id>`
-      - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/pybdsf/`. Otherwise, there would be too many files in a single directory.
+      - The script creates a directory for each beam in `/data/apertif/<TASKID>/qa/continuum/<beam>/`. Otherwise, there would be too many files in a single directory.
 
 5. Run line qa
+   
+   - Example: `python run_cube_stats.py <obs_id>`
 
 6. Run mosaic qa
 
