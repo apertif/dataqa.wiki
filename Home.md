@@ -10,6 +10,8 @@ crosscal<br>
 
 ## Procedure
 
+At any time during the process you can run `create_report.py <obs_id>` to create the QA overview
+
 1. Initial setup
    1. Log-in to Happili-01
    2. Open a screen session (optional, but recommended)
