@@ -26,6 +26,8 @@ At any time during the process you can run `create_report.py <obs_id>` to create
 
 3. Run selfcal qa
 
+   - Example: `python run_scal_plots.py <obs_id> <target>`
+
 4. Run continuum qa
 
    - Example: `python run_continuum_validation.py <obs_id>`
