@@ -36,8 +36,11 @@ At any time during the process you can run `create_report.py <obs_id>` to create
 5. Run line qa
    
    - Example: `python run_cube_stats.py <obs_id>`
+6. Subtract continuum from line cube
 
-6. Run mosaic qa
+   - Example: `subtract_continuum.py <obs_id>`
+
+7. Run mosaic qa
 
    1. Run mosaic
       - `python make_mosaic_image.py <obs_id>`
@@ -53,4 +56,4 @@ At any time during the process you can run `create_report.py <obs_id>` to create
 
 
 
-7. Put relevant information into Google-Doc
+8. Put relevant information into Google-Doc
