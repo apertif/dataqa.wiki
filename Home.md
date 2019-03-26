@@ -39,7 +39,7 @@ At any time during the process you can run `create_report.py <obs_id>` to create
 
 6. Subtract continuum from line cube
 
-   - Example: `subtract_continuum.py <obs_id>`
+   - Example: `python subtract_continuum.py <obs_id>`
    - It creates a new fits file: `/data*/apertif/<obs_id>/<beam>/line/cubes/HI_image_cube_contsub.fits`
    - `contsub.src` is the bash version of `subtract_continuum.py`
 
